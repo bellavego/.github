@@ -1,8 +1,8 @@
 # BellAveGo
 
-Finance and law job lists, updated three times a day from employers' own career sites: banks, trading firms, funds, real estate investors and law firms. Every role is tagged by class year and the experience the posting asks for.
+Finance, law and real estate job lists, updated once a day from employers' own career sites: banks, trading firms, funds, real estate investors and law firms. Each role shows its class year or years of experience, and pay when the posting states it.
 
-**Get your 8 best open roles by email, free:** [bellavego.com](https://www.bellavego.com?utm_source=github&utm_medium=org_profile)
+**Search and filter them all:** [bellavego.com](https://www.bellavego.com?utm_source=github&utm_medium=org_profile). Roles are open to everyone 3 days after posting.
 
 ## Summer 2028 internships (class of 2029)
 
@@ -49,7 +49,7 @@ Finance and law job lists, updated three times a day from employers' own career 
 - [In-House Legal and General Counsel Jobs](https://github.com/bellavego/in-house-legal-jobs)
 - [Lateral Attorney Jobs (2-5 Years Experience)](https://github.com/bellavego/lateral-attorney-jobs)
 - [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs)
-- [1L and 2L Summer Associate Programs (Summer 2027)](https://github.com/bellavego/law-summer-associate-2027)
+- [1L and 2L Summer Associate Programs (Summer 2027 and 2028)](https://github.com/bellavego/law-summer-associate-2027)
 - [Los Angeles Law Jobs](https://github.com/bellavego/los-angeles-law-jobs)
 - [Miami Law Jobs](https://github.com/bellavego/miami-law-jobs)
 - [New York Law Jobs](https://github.com/bellavego/nyc-law-jobs)
