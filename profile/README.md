@@ -25,13 +25,13 @@ Finance, law and real estate job lists, updated once a day from employers' own c
 
 ## Law students
 
-- [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027): 164 free to open
+- [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027): 175 free to open
 - [Summer Associate Programs 2027 and 2028 for 1Ls and 2Ls](https://github.com/bellavego/law-summer-associate-2027): 452 free to open
 - [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships): 131 free to open
 
 ## First jobs, class of 2027 and 0-2 years
 
-- [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027): 218 free to open
+- [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027): 219 free to open
 - [Entry-Level Investment Banking Jobs](https://github.com/bellavego/entry-level-investment-banking-jobs): 252 free to open
 - [Real Estate Internships and Entry-Level Jobs](https://github.com/bellavego/real-estate-internships-entry-level): 125 free to open
 - [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs): 1,241 free to open
@@ -45,14 +45,14 @@ Finance, law and real estate job lists, updated once a day from employers' own c
 - [New York City Finance Jobs](https://github.com/bellavego/nyc-finance-jobs): 763 free to open
 - [Chicago Finance Jobs](https://github.com/bellavego/chicago-finance-jobs): 184 free to open
 - [Boston Finance Jobs](https://github.com/bellavego/boston-finance-jobs): 94 free to open
-- [Asset Management and Private Markets Jobs](https://github.com/bellavego/asset-management-jobs): 650 free to open
+- [Asset Management and Private Markets Jobs](https://github.com/bellavego/asset-management-jobs): 658 free to open
 - [Equity Research Jobs](https://github.com/bellavego/equity-research-jobs): 98 free to open
-- [California Finance Jobs](https://github.com/bellavego/california-finance-jobs): 219 free to open
+- [California Finance Jobs](https://github.com/bellavego/california-finance-jobs): 220 free to open
 - [Texas Finance Jobs](https://github.com/bellavego/texas-finance-jobs): 141 free to open
-- [Private Equity Jobs and Internships](https://github.com/bellavego/private-equity-jobs): 312 free to open
+- [Private Equity Jobs and Internships](https://github.com/bellavego/private-equity-jobs): 320 free to open
 - [Private Credit and Direct Lending Jobs](https://github.com/bellavego/private-credit-jobs): 48 free to open
 - [Sales and Trading Jobs](https://github.com/bellavego/sales-and-trading-jobs): 217 free to open
-- [Lateral Finance Jobs (2-5 Years Experience)](https://github.com/bellavego/lateral-finance-jobs): 711 free to open
+- [Lateral Finance Jobs (2-5 Years Experience)](https://github.com/bellavego/lateral-finance-jobs): 712 free to open
 - [San Francisco Finance Jobs](https://github.com/bellavego/san-francisco-finance-jobs): 67 free to open
 - [Venture Capital Jobs](https://github.com/bellavego/venture-capital-jobs): 46 free to open
 - [Restructuring and Distressed Jobs](https://github.com/bellavego/restructuring-distressed-jobs): 51 free to open
@@ -61,7 +61,7 @@ Finance, law and real estate job lists, updated once a day from employers' own c
 
 - [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs): 1,143 free to open
 - [Florida Legal Jobs](https://github.com/bellavego/florida-legal-jobs): 219 free to open
-- [Compliance, Privacy and Risk Jobs](https://github.com/bellavego/compliance-risk-jobs): 203 free to open
+- [Compliance, Privacy and Risk Jobs](https://github.com/bellavego/compliance-risk-jobs): 204 free to open
 - [New York Law Jobs](https://github.com/bellavego/nyc-law-jobs): 434 free to open
 - [California Law Jobs](https://github.com/bellavego/california-law-jobs): 576 free to open
 - [Texas Law Jobs](https://github.com/bellavego/texas-law-jobs): 242 free to open
