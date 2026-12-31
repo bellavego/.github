@@ -17,6 +17,8 @@ Finance, law and real estate job lists, updated once a day from employers' own c
 - [Summer 2027 Finance Internships and Law Internships](https://github.com/bellavego/summer-2027-internships-finance-law): 437 free to open
 - [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships): 17 free to open
 - [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships): 90 free to open
+- [Summer 2027 Asset Management and Equity Research Internships](https://github.com/bellavego/summer-2027-asset-management-internships): 26 free to open
+- [Summer 2027 Sales and Trading and Hedge Fund Internships](https://github.com/bellavego/summer-2027-sales-and-trading-internships): 43 free to open
 - [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc): 53 free to open
 - [Summer 2027 Finance Internships in California](https://github.com/bellavego/summer-2027-finance-internships-california): 27 free to open
 - [Summer 2027 Finance Internships in Texas](https://github.com/bellavego/summer-2027-finance-internships-texas): 22 free to open
@@ -31,6 +33,7 @@ Finance, law and real estate job lists, updated once a day from employers' own c
 - [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027): 178 free to open
 - [Summer Associate Programs 2027 and 2028 for 1Ls and 2Ls](https://github.com/bellavego/law-summer-associate-2027): 460 free to open
 - [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships): 131 free to open
+- [Summer 2027 Legal Internships in New York City](https://github.com/bellavego/summer-2027-legal-internships-nyc): 39 free to open
 - [Summer 2027 Legal Internships in California](https://github.com/bellavego/summer-2027-legal-internships-california): 46 free to open
 
 ## First jobs, class of 2027 and 0-2 years
