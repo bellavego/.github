@@ -1,6 +1,6 @@
 # BellAveGo
 
-Finance, law and real estate job lists, updated once a day from employers' own career sites. Each role shows its class year or years of experience, and pay and closing dates when the posting states them. Every role is free. One posted in the last 3 days needs a free account (Google, no card), and we email members the new ones that fit them. Updated December 31, 2026.
+Finance, law and real estate job lists, updated once a day from employers' own career sites. Each role shows its class year or years of experience, and pay and closing dates when the posting states them. Every list is free to read, and so is a role's page once the role is 3 days old. Apply, and roles posted in the last 3 days, need a free account: one click with Google, no card. We email members the new roles that fit them. Updated December 31, 2026.
 
 **Search and filter them all:** [bellavego.com](https://www.bellavego.com/?utm_source=github&utm_medium=org_profile&utm_campaign=profile&utm_content=profile.top)
 
@@ -8,6 +8,7 @@ Finance, law and real estate job lists, updated once a day from employers' own c
 
 - [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships): 220 free to open
 - [Summer 2028 Investment Banking Internships](https://github.com/bellavego/summer-2028-investment-banking-internships): 184 free to open
+- [Summer 2028 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2028-private-equity-internships): 30 free to open
 - [Summer 2028 Finance Internships in New York](https://github.com/bellavego/summer-2028-finance-internships-nyc): 108 free to open
 - [Summer 2028 Finance Internships in Chicago](https://github.com/bellavego/summer-2028-finance-internships-chicago): 28 free to open
 - [Summer 2028 Finance Internships in California](https://github.com/bellavego/summer-2028-finance-internships-california): 30 free to open
