@@ -1,6 +1,6 @@
 # BellAveGo
 
-Finance, law and real estate job lists, updated once a day from employers' own career sites. Each role shows its class year or years of experience, and pay and closing dates when the posting states them. Roles are free to open, with no account, 3 days after posting. Updated December 30, 2026.
+Finance, law and real estate job lists, updated once a day from employers' own career sites. Each role shows its class year or years of experience, and pay and closing dates when the posting states them. Every role is free. One posted in the last 3 days needs a free account (Google, no card), and we email members the new ones that fit them. Updated December 30, 2026.
 
 **Search and filter them all:** [bellavego.com](https://www.bellavego.com/?utm_source=github&utm_medium=org_profile&utm_campaign=profile&utm_content=profile.top)
 
@@ -18,6 +18,9 @@ Finance, law and real estate job lists, updated once a day from employers' own c
 - [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships): 17 free to open
 - [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships): 90 free to open
 - [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc): 53 free to open
+- [Summer 2027 Finance Internships in California](https://github.com/bellavego/summer-2027-finance-internships-california): 27 free to open
+- [Summer 2027 Finance Internships in Texas](https://github.com/bellavego/summer-2027-finance-internships-texas): 22 free to open
+- [Summer 2027 Finance Internships in Chicago](https://github.com/bellavego/summer-2027-finance-internships-chicago): 15 free to open
 - [Summer 2027 Real Estate Internships](https://github.com/bellavego/summer-2027-real-estate-internships): 81 free to open
 - [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027): 84 free to open
 - [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships): 131 free to open
@@ -28,6 +31,7 @@ Finance, law and real estate job lists, updated once a day from employers' own c
 - [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027): 178 free to open
 - [Summer Associate Programs 2027 and 2028 for 1Ls and 2Ls](https://github.com/bellavego/law-summer-associate-2027): 460 free to open
 - [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships): 131 free to open
+- [Summer 2027 Legal Internships in California](https://github.com/bellavego/summer-2027-legal-internships-california): 46 free to open
 
 ## First jobs, class of 2027 and 0-2 years
 
