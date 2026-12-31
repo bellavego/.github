@@ -27,8 +27,10 @@ Finance, law and real estate job lists, updated once a day from employers' own c
 - [Summer 2027 Real Estate Internships](https://github.com/bellavego/summer-2027-real-estate-internships): 81 free to open
 - [Venture Capital Internships 2027](https://github.com/bellavego/venture-capital-internships-2027): 19 free to open
 - [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027): 83 free to open
+- [Private Credit Internships and Credit Internships, Summer 2027 and 2028](https://github.com/bellavego/private-credit-internships-2027): 29 free to open
 - [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships): 130 free to open
 - [MBA Finance Internships and Summer Associate Programs, Summer 2027](https://github.com/bellavego/mba-finance-internships-2027): 55 free to open
+- [Finance and Law Internship Deadlines 2027](https://github.com/bellavego/finance-law-internship-deadlines-2027): 265 free to open
 
 ## Law students
 
@@ -85,5 +87,6 @@ Finance, law and real estate job lists, updated once a day from employers' own c
 - [Atlanta Law Jobs](https://github.com/bellavego/atlanta-law-jobs): 57 free to open
 - [Los Angeles Law Jobs](https://github.com/bellavego/los-angeles-law-jobs): 145 free to open
 - [Miami Law Jobs](https://github.com/bellavego/miami-law-jobs): 50 free to open
+- [Patent Jobs and Intellectual Property Law Jobs](https://github.com/bellavego/patent-ip-law-jobs): 121 free to open
 
 Prep guides and timelines: [Awesome Finance Recruiting](https://github.com/bellavego/awesome-finance-recruiting). Wrong tag or a closed role? Open an issue on that list.
