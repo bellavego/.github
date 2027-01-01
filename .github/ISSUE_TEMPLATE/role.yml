@@ -1,0 +1,32 @@
+name: Missing or closed role
+description: Tell us about a role that is not on this list, or one that has closed
+title: "[Role] "
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options:
+        - A role is missing
+        - A role on the list has closed
+        - Something in a row is wrong (date, city, pay, class year)
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the employer's own posting
+      description: The employer's career site, without tracking codes. No LinkedIn or Indeed links if you can avoid it.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: employer
+    attributes:
+      label: Employer and role
+      placeholder: Employer, 2028 Summer Analyst, New York
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: The closing date, who can apply, or what is wrong. Please leave out personal details; issues are public.
