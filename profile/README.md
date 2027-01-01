@@ -9,16 +9,16 @@ Finance, law and real estate job lists, updated once a day from employers' own c
 | You are | Start here |
 |---|---|
 | Sophomore (class of 2029) | [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships) (232)<br>[Summer 2028 Investment Banking Internships](https://github.com/bellavego/summer-2028-investment-banking-internships) (185) |
-| Junior (class of 2028) | [Summer 2027 Finance Internships and Law Internships](https://github.com/bellavego/summer-2027-internships-finance-law) (448)<br>[Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) (17)<br>[Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) (87) |
-| Senior or recent graduate | [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027) (276)<br>[Entry-Level Investment Banking Jobs](https://github.com/bellavego/entry-level-investment-banking-jobs) (256) |
+| Junior (class of 2028) | [Summer 2027 Finance Internships and Law Internships](https://github.com/bellavego/summer-2027-internships-finance-law) (443)<br>[Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) (17)<br>[Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) (84) |
+| Senior or recent graduate | [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027) (261)<br>[Entry-Level Investment Banking Jobs](https://github.com/bellavego/entry-level-investment-banking-jobs) (255) |
 | MBA student | [MBA Finance Internships and Summer Associate Programs, Summer 2027](https://github.com/bellavego/mba-finance-internships-2027) (55) |
-| Working, 2-5 years | [Lateral Finance Jobs (2-5 Years Experience)](https://github.com/bellavego/lateral-finance-jobs) (986)<br>[Lateral Attorney Jobs (2-5 Years Experience)](https://github.com/bellavego/lateral-attorney-jobs) (916) |
-| 1L, for this summer | [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027) (181)<br>[Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) (130) |
+| Working, 2-5 years | [Lateral Finance Jobs (2-5 Years Experience)](https://github.com/bellavego/lateral-finance-jobs) (1,004)<br>[Lateral Attorney Jobs (2-5 Years Experience)](https://github.com/bellavego/lateral-attorney-jobs) (911) |
+| 1L, for this summer | [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027) (176)<br>[Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) (128) |
 | 1L, for the 2L summer | [2L Summer Associate Programs, Summer 2028](https://github.com/bellavego/2l-summer-associate-2028) (132) |
-| 2L | [Summer Associate Programs 2027 and 2028 for 1Ls and 2Ls](https://github.com/bellavego/law-summer-associate-2027) (465)<br>[Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) (130) |
-| Attorney | [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs) (1,188)<br>[In-House Legal and General Counsel Jobs](https://github.com/bellavego/in-house-legal-jobs) (385)<br>[Public Defender, Prosecutor and Government Attorney Jobs](https://github.com/bellavego/public-defender-government-law-jobs) (90) |
-| No law degree | [Paralegal and Legal Jobs That Don't Require a JD](https://github.com/bellavego/paralegal-jobs-no-jd) (336)<br>[Compliance, Privacy and Risk Jobs](https://github.com/bellavego/compliance-risk-jobs) (214) |
-| Real estate | [Summer 2027 Real Estate Internships](https://github.com/bellavego/summer-2027-real-estate-internships) (81)<br>[Real Estate Internships and Entry-Level Jobs](https://github.com/bellavego/real-estate-internships-entry-level) (136)<br>[Real Estate Finance Jobs](https://github.com/bellavego/real-estate-finance-jobs) (333) |
+| 2L | [Summer Associate Programs 2027 and 2028 for 1Ls and 2Ls](https://github.com/bellavego/law-summer-associate-2027) (459)<br>[Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) (128) |
+| Attorney | [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs) (1,175)<br>[In-House Legal and General Counsel Jobs](https://github.com/bellavego/in-house-legal-jobs) (386)<br>[Public Defender, Prosecutor and Government Attorney Jobs](https://github.com/bellavego/public-defender-government-law-jobs) (90) |
+| No law degree | [Paralegal and Legal Jobs That Don't Require a JD](https://github.com/bellavego/paralegal-jobs-no-jd) (336)<br>[Compliance, Privacy and Risk Jobs](https://github.com/bellavego/compliance-risk-jobs) (215) |
+| Real estate | [Summer 2027 Real Estate Internships](https://github.com/bellavego/summer-2027-real-estate-internships) (81)<br>[Real Estate Internships and Entry-Level Jobs](https://github.com/bellavego/real-estate-internships-entry-level) (136)<br>[Real Estate Finance Jobs](https://github.com/bellavego/real-estate-finance-jobs) (338) |
 
 Numbers are jobs free to open today.
 
@@ -33,86 +33,86 @@ Numbers are jobs free to open today.
 
 ## Summer 2027 internships, class of 2028
 
-- [Summer 2027 Finance Internships and Law Internships](https://github.com/bellavego/summer-2027-internships-finance-law): 448 free to open
+- [Summer 2027 Finance Internships and Law Internships](https://github.com/bellavego/summer-2027-internships-finance-law): 443 free to open
 - [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships): 17 free to open
-- [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships): 87 free to open
-- [Summer 2027 Asset Management and Equity Research Internships](https://github.com/bellavego/summer-2027-asset-management-internships): 25 free to open
-- [Summer 2027 Sales and Trading and Hedge Fund Internships](https://github.com/bellavego/summer-2027-sales-and-trading-internships): 40 free to open
-- [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc): 50 free to open
-- [Summer 2027 Finance Internships in California](https://github.com/bellavego/summer-2027-finance-internships-california): 27 free to open
+- [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships): 84 free to open
+- [Summer 2027 Asset Management and Equity Research Internships](https://github.com/bellavego/summer-2027-asset-management-internships): 24 free to open
+- [Summer 2027 Sales and Trading and Hedge Fund Internships](https://github.com/bellavego/summer-2027-sales-and-trading-internships): 39 free to open
+- [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc): 48 free to open
+- [Summer 2027 Finance Internships in California](https://github.com/bellavego/summer-2027-finance-internships-california): 26 free to open
 - [Summer 2027 Finance Internships in Texas](https://github.com/bellavego/summer-2027-finance-internships-texas): 24 free to open
 - [Summer 2027 Finance Internships in Chicago](https://github.com/bellavego/summer-2027-finance-internships-chicago): 18 free to open
 - [Summer 2027 Finance Internships in Florida](https://github.com/bellavego/summer-2027-finance-internships-florida): 14 free to open
 - [Summer 2027 Real Estate Internships](https://github.com/bellavego/summer-2027-real-estate-internships): 81 free to open
 - [Venture Capital Internships 2027](https://github.com/bellavego/venture-capital-internships-2027): 18 free to open
-- [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027): 84 free to open
+- [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027): 83 free to open
 - [Private Credit Internships and Credit Internships, Summer 2027 and 2028](https://github.com/bellavego/private-credit-internships-2027): 30 free to open
 - [Wealth Management Internships, Summer 2027, and Class of 2027 Programs](https://github.com/bellavego/wealth-management-internships-2027): 22 free to open
-- [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships): 130 free to open
+- [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships): 128 free to open
 - [MBA Finance Internships and Summer Associate Programs, Summer 2027](https://github.com/bellavego/mba-finance-internships-2027): 55 free to open
 - [Finance and Law Internship Deadlines 2027](https://github.com/bellavego/finance-law-internship-deadlines-2027): 242 free to open
 
 ## Law students
 
-- [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027): 181 free to open
+- [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027): 176 free to open
 - [2L Summer Associate Programs, Summer 2028](https://github.com/bellavego/2l-summer-associate-2028): 132 free to open
-- [Summer Associate Programs 2027 and 2028 for 1Ls and 2Ls](https://github.com/bellavego/law-summer-associate-2027): 465 free to open
-- [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships): 130 free to open
+- [Summer Associate Programs 2027 and 2028 for 1Ls and 2Ls](https://github.com/bellavego/law-summer-associate-2027): 459 free to open
+- [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships): 128 free to open
 - [Public Interest Law Internships, Summer 2027](https://github.com/bellavego/public-interest-law-internships-2027): 87 free to open
 - [Summer 2027 Legal Internships in New York City](https://github.com/bellavego/summer-2027-legal-internships-nyc): 39 free to open
 - [Summer 2027 Legal Internships in California](https://github.com/bellavego/summer-2027-legal-internships-california): 46 free to open
-- [Summer 2027 Legal Internships in Washington, DC](https://github.com/bellavego/summer-2027-legal-internships-dc): 33 free to open
+- [Summer 2027 Legal Internships in Washington, DC](https://github.com/bellavego/summer-2027-legal-internships-dc): 30 free to open
 
 ## First jobs, class of 2027 and 0-2 years
 
-- [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027): 276 free to open
-- [Entry-Level Investment Banking Jobs](https://github.com/bellavego/entry-level-investment-banking-jobs): 256 free to open
+- [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027): 261 free to open
+- [Entry-Level Investment Banking Jobs](https://github.com/bellavego/entry-level-investment-banking-jobs): 255 free to open
 - [Real Estate Internships and Entry-Level Jobs](https://github.com/bellavego/real-estate-internships-entry-level): 136 free to open
-- [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs): 1,225 free to open
+- [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs): 1,215 free to open
 - [Paralegal and Legal Jobs That Don't Require a JD](https://github.com/bellavego/paralegal-jobs-no-jd): 336 free to open
 
 ## Finance and real estate jobs
 
-- [Real Estate Finance Jobs](https://github.com/bellavego/real-estate-finance-jobs): 333 free to open
-- [Quant Jobs, Trading Jobs and Hedge Fund Jobs](https://github.com/bellavego/quant-trading-hedge-fund-jobs): 349 free to open
+- [Real Estate Finance Jobs](https://github.com/bellavego/real-estate-finance-jobs): 338 free to open
+- [Quant Jobs, Trading Jobs and Hedge Fund Jobs](https://github.com/bellavego/quant-trading-hedge-fund-jobs): 338 free to open
 - [Investment Banking Jobs](https://github.com/bellavego/investment-banking-jobs): 514 free to open
-- [New York City Finance Jobs](https://github.com/bellavego/nyc-finance-jobs): 831 free to open
-- [Chicago Finance Jobs](https://github.com/bellavego/chicago-finance-jobs): 216 free to open
-- [Boston Finance Jobs](https://github.com/bellavego/boston-finance-jobs): 108 free to open
-- [Asset Management and Private Markets Jobs](https://github.com/bellavego/asset-management-jobs): 676 free to open
-- [Equity Research Jobs](https://github.com/bellavego/equity-research-jobs): 99 free to open
-- [Wealth Management Jobs](https://github.com/bellavego/wealth-management-jobs): 566 free to open
-- [California Finance Jobs](https://github.com/bellavego/california-finance-jobs): 294 free to open
-- [Texas Finance Jobs](https://github.com/bellavego/texas-finance-jobs): 199 free to open
+- [New York City Finance Jobs](https://github.com/bellavego/nyc-finance-jobs): 828 free to open
+- [Chicago Finance Jobs](https://github.com/bellavego/chicago-finance-jobs): 214 free to open
+- [Boston Finance Jobs](https://github.com/bellavego/boston-finance-jobs): 107 free to open
+- [Asset Management and Private Markets Jobs](https://github.com/bellavego/asset-management-jobs): 674 free to open
+- [Equity Research Jobs](https://github.com/bellavego/equity-research-jobs): 101 free to open
+- [Wealth Management Jobs](https://github.com/bellavego/wealth-management-jobs): 594 free to open
+- [California Finance Jobs](https://github.com/bellavego/california-finance-jobs): 295 free to open
+- [Texas Finance Jobs](https://github.com/bellavego/texas-finance-jobs): 200 free to open
 - [Private Equity Jobs and Internships](https://github.com/bellavego/private-equity-jobs): 331 free to open
 - [Private Credit and Direct Lending Jobs](https://github.com/bellavego/private-credit-jobs): 50 free to open
-- [Sales and Trading Jobs](https://github.com/bellavego/sales-and-trading-jobs): 214 free to open
-- [Lateral Finance Jobs (2-5 Years Experience)](https://github.com/bellavego/lateral-finance-jobs): 986 free to open
-- [San Francisco Finance Jobs](https://github.com/bellavego/san-francisco-finance-jobs): 88 free to open
-- [Venture Capital Jobs](https://github.com/bellavego/venture-capital-jobs): 50 free to open
+- [Sales and Trading Jobs](https://github.com/bellavego/sales-and-trading-jobs): 208 free to open
+- [Lateral Finance Jobs (2-5 Years Experience)](https://github.com/bellavego/lateral-finance-jobs): 1,004 free to open
+- [San Francisco Finance Jobs](https://github.com/bellavego/san-francisco-finance-jobs): 89 free to open
+- [Venture Capital Jobs](https://github.com/bellavego/venture-capital-jobs): 49 free to open
 - [Restructuring and Distressed Jobs](https://github.com/bellavego/restructuring-distressed-jobs): 49 free to open
-- [Fixed Income Jobs and Credit Research Jobs](https://github.com/bellavego/fixed-income-jobs): 68 free to open
+- [Fixed Income Jobs and Credit Research Jobs](https://github.com/bellavego/fixed-income-jobs): 66 free to open
 - [Charlotte Finance Jobs](https://github.com/bellavego/charlotte-finance-jobs): 54 free to open
 - [Credit Analyst Jobs and Underwriting Jobs](https://github.com/bellavego/credit-analyst-jobs): 73 free to open
 
 ## Law jobs
 
-- [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs): 1,188 free to open
+- [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs): 1,175 free to open
 - [Florida Legal Jobs](https://github.com/bellavego/florida-legal-jobs): 223 free to open
-- [Compliance, Privacy and Risk Jobs](https://github.com/bellavego/compliance-risk-jobs): 214 free to open
-- [New York Law Jobs](https://github.com/bellavego/nyc-law-jobs): 450 free to open
-- [California Law Jobs](https://github.com/bellavego/california-law-jobs): 606 free to open
-- [Texas Law Jobs](https://github.com/bellavego/texas-law-jobs): 243 free to open
-- [Washington DC Law Jobs](https://github.com/bellavego/dc-law-jobs): 166 free to open
-- [In-House Legal and General Counsel Jobs](https://github.com/bellavego/in-house-legal-jobs): 385 free to open
+- [Compliance, Privacy and Risk Jobs](https://github.com/bellavego/compliance-risk-jobs): 215 free to open
+- [New York Law Jobs](https://github.com/bellavego/nyc-law-jobs): 448 free to open
+- [California Law Jobs](https://github.com/bellavego/california-law-jobs): 600 free to open
+- [Texas Law Jobs](https://github.com/bellavego/texas-law-jobs): 240 free to open
+- [Washington DC Law Jobs](https://github.com/bellavego/dc-law-jobs): 163 free to open
+- [In-House Legal and General Counsel Jobs](https://github.com/bellavego/in-house-legal-jobs): 386 free to open
 - [Chicago Law Jobs](https://github.com/bellavego/chicago-law-jobs): 156 free to open
-- [Lateral Attorney Jobs (2-5 Years Experience)](https://github.com/bellavego/lateral-attorney-jobs): 916 free to open
+- [Lateral Attorney Jobs (2-5 Years Experience)](https://github.com/bellavego/lateral-attorney-jobs): 911 free to open
 - [Boston Law Jobs](https://github.com/bellavego/boston-law-jobs): 67 free to open
-- [Atlanta Law Jobs](https://github.com/bellavego/atlanta-law-jobs): 57 free to open
-- [Los Angeles Law Jobs](https://github.com/bellavego/los-angeles-law-jobs): 146 free to open
+- [Atlanta Law Jobs](https://github.com/bellavego/atlanta-law-jobs): 56 free to open
+- [Los Angeles Law Jobs](https://github.com/bellavego/los-angeles-law-jobs): 145 free to open
 - [Miami Law Jobs](https://github.com/bellavego/miami-law-jobs): 50 free to open
 - [Patent Jobs and Intellectual Property Law Jobs](https://github.com/bellavego/patent-ip-law-jobs): 122 free to open
-- [Remote Legal Jobs](https://github.com/bellavego/remote-legal-jobs): 126 free to open
+- [Remote Legal Jobs](https://github.com/bellavego/remote-legal-jobs): 132 free to open
 - [Public Defender, Prosecutor and Government Attorney Jobs](https://github.com/bellavego/public-defender-government-law-jobs): 90 free to open
 
 Prep guides and timelines: [Awesome Finance Recruiting](https://github.com/bellavego/awesome-finance-recruiting). Wrong tag or a closed role? Open an issue on that list.
