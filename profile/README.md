@@ -22,6 +22,11 @@ Finance, law and real estate job lists, updated once a day from employers' own c
 
 Numbers are jobs free to open today.
 
+## Tools
+
+- [Finance internship tracker](https://github.com/bellavego/finance-internship-tracker): a spreadsheet to copy, with the open summer 2028, summer 2027 and law student programs filled in
+- [Internship deadlines calendar](https://github.com/bellavego/finance-internship-deadlines-calendar): closing dates in Google, Apple or Outlook
+
 ## Summer 2028 internships, class of 2029
 
 - [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships): 232 free to open
