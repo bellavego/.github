@@ -26,6 +26,7 @@ Numbers are jobs free to open today.
 
 - [Finance internship tracker](https://github.com/bellavego/finance-internship-tracker): a spreadsheet to copy, with the open summer 2028, summer 2027 and law student programs filled in
 - [Internship deadlines calendar](https://github.com/bellavego/finance-internship-deadlines-calendar): closing dates in Google, Apple or Outlook
+- [Finance interview questions](https://github.com/bellavego/finance-interview-questions): practice questions with worked answers
 
 ## Summer 2028 internships, class of 2029
 
@@ -55,7 +56,7 @@ Numbers are jobs free to open today.
 - [Wealth Management Internships, Summer 2027, and Class of 2027 Programs](https://github.com/bellavego/wealth-management-internships-2027): 22 free to open
 - [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships): 129 free to open
 - [MBA Finance Internships and Summer Associate Programs, Summer 2027](https://github.com/bellavego/mba-finance-internships-2027): 55 free to open
-- [Finance and Law Internship Deadlines 2027](https://github.com/bellavego/finance-law-internship-deadlines-2027): 244 free to open
+- [Finance and Law Internship Deadlines 2027](https://github.com/bellavego/finance-law-internship-deadlines-2027): 241 free to open
 
 ## Law students
 
