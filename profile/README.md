@@ -45,9 +45,9 @@ Numbers are jobs free to open today.
 - [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships): 93 free to open
 - [Summer 2027 Asset Management and Equity Research Internships](https://github.com/bellavego/summer-2027-asset-management-internships): 29 free to open
 - [Summer 2027 Sales and Trading and Hedge Fund Internships](https://github.com/bellavego/summer-2027-sales-and-trading-internships): 42 free to open
-- [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc): 52 free to open
+- [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc): 53 free to open
 - [Summer 2027 Finance Internships in California](https://github.com/bellavego/summer-2027-finance-internships-california): 28 free to open
-- [Summer 2027 Finance Internships in Texas](https://github.com/bellavego/summer-2027-finance-internships-texas): 29 free to open
+- [Summer 2027 Finance Internships in Texas](https://github.com/bellavego/summer-2027-finance-internships-texas): 28 free to open
 - [Summer 2027 Finance Internships in Chicago](https://github.com/bellavego/summer-2027-finance-internships-chicago): 19 free to open
 - [Summer 2027 Finance Internships in Florida](https://github.com/bellavego/summer-2027-finance-internships-florida): 14 free to open
 - [Summer 2027 Real Estate Internships](https://github.com/bellavego/summer-2027-real-estate-internships): 83 free to open
@@ -83,14 +83,14 @@ Numbers are jobs free to open today.
 - [Real Estate Finance Jobs](https://github.com/bellavego/real-estate-finance-jobs): 365 free to open
 - [Quant Jobs, Trading Jobs and Hedge Fund Jobs](https://github.com/bellavego/quant-trading-hedge-fund-jobs): 344 free to open
 - [Investment Banking Jobs](https://github.com/bellavego/investment-banking-jobs): 531 free to open
-- [New York City Finance Jobs](https://github.com/bellavego/nyc-finance-jobs): 865 free to open
+- [New York City Finance Jobs](https://github.com/bellavego/nyc-finance-jobs): 866 free to open
 - [Chicago Finance Jobs](https://github.com/bellavego/chicago-finance-jobs): 225 free to open
 - [Boston Finance Jobs](https://github.com/bellavego/boston-finance-jobs): 112 free to open
 - [Asset Management and Private Markets Jobs](https://github.com/bellavego/asset-management-jobs): 706 free to open
 - [Equity Research Jobs](https://github.com/bellavego/equity-research-jobs): 106 free to open
 - [Wealth Management Jobs](https://github.com/bellavego/wealth-management-jobs): 672 free to open
 - [California Finance Jobs](https://github.com/bellavego/california-finance-jobs): 303 free to open
-- [Texas Finance Jobs](https://github.com/bellavego/texas-finance-jobs): 217 free to open
+- [Texas Finance Jobs](https://github.com/bellavego/texas-finance-jobs): 216 free to open
 - [Private Equity Jobs and Internships](https://github.com/bellavego/private-equity-jobs): 340 free to open
 - [Private Credit and Direct Lending Jobs](https://github.com/bellavego/private-credit-jobs): 65 free to open
 - [Sales and Trading Jobs](https://github.com/bellavego/sales-and-trading-jobs): 212 free to open
